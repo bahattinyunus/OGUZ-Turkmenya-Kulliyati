@@ -103,3 +103,7 @@ Bu çalışma, kolektif bir hafıza inşa etme çabasıdır. Arşivi zenginleşt
 
 ---
 *Toroslar'ın dumanlı zirvelerinden, Akdeniz'in kadim kıyılarına kadar bu yol hepimizin. Biz bu yola "Yaylak Yolu" dedik, sonu hakikate ve bağımsızlığa çıksın diye.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
