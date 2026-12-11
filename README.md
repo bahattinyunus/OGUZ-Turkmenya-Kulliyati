@@ -104,6 +104,14 @@ Bu çalışma, kolektif bir hafıza inşa etme çabasıdır. Arşivi zenginleşt
 ---
 *Toroslar'ın dumanlı zirvelerinden, Akdeniz'in kadim kıyılarına kadar bu yol hepimizin. Biz bu yola "Yaylak Yolu" dedik, sonu hakikate ve bağımsızlığa çıksın diye.*
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AI%20%26%20MACHINE%20LEARNING-7C3AED?style=for-the-badge" alt="AI & Machine Learning" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
